@@ -1,0 +1,113 @@
+{
+  "id": "72947900-e12f-4e44-ae59-fb7bff6b388e",
+  "status": "completed",
+  "created_at": "2025-12-09T05:01:24.297085",
+  "updated_at": "2025-12-09T05:02:55.240894",
+  "input": {
+    "topic": "Best Consulting Companies",
+    "word_count": 1500,
+    "language": "en"
+  },
+  "serp_results": [
+    {
+      "rank": 1,
+      "url": "https://caseinterview.com/top-consulting-firms",
+      "title": "15 Top Consulting Firms (2025)",
+      "snippet": "15 Top Consulting Firms (2025) · McKinsey · Boston Consulting Group (BCG) · Bain & Company · Accenture · Oliver Wyman · Booz Allen Hamilton · Deloitte ..."
+    },
+    {
+      "rank": 2,
+      "url": "https://vault.com/best-companies-to-work-for/consulting/best-consulting-firms-prestige",
+      "title": "Best Consulting Firms to Work For | Most Prestigious - Vault",
+      "snippet": "The top 3 most prestigious consulting firms are McKinsey, Boston Consulting Group (BCG), and Bain, according to North American consultants."
+    }
+  ],
+  "serp_analysis": {
+    "primary_keyword": "Best Consulting Companies",
+    "secondary_keywords": [
+      "remote work tools",
+      "team productivity",
+      "collaboration apps"
+    ],
+    "common_subtopics": [],
+    "search_intent": "Commercial investigation / list-based comparison",
+    "avg_word_count_estimate": 2000
+  },
+  "outline": {
+    "h1": "Best Best consulting companies in 2000",
+    "sections": [
+      {
+        "heading": "Introduction",
+        "level": 2,
+        "slug": "introduction",
+        "children": []
+      },
+      {
+        "heading": "Key Categories of Productivity Tools",
+        "level": 2,
+        "slug": "key-categories-of-productivity-tools",
+        "children": []
+      }
+    ],
+    "faqs": [
+      "What are the best productivity tools for remote teams?",
+      "How many tools should a remote team use?"
+    ]
+  },
+  "article": {
+    "title": "Best Best consulting companies in 2000",
+    "language": "en",
+    "word_count_target": 1500,
+    "body_markdown": "# Best Best consulting companies in 2000\n\nIn today’s fast-paced business landscape, the rise of remote work has transformed how companies operate... (Full content truncated for brevity)",
+    "seo": {
+      "meta_title": "Best Best consulting companies for Remote Teams",
+      "meta_description": "Discover the best Best Consulting Companies for remote teams, with practical recommendations, tool categories, and tips for improving collaboration."
+    },
+    "keyword_analysis": {
+      "primary_keyword": "Best Consulting Companies",
+      "secondary_keywords": [
+        "remote team tools",
+        "productivity software"
+      ],
+      "semantic_keywords": [
+        "async communication",
+        "knowledge sharing"
+      ]
+    },
+    "structured_data": {
+      "json_ld": {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Best Best consulting companies for Remote Teams",
+        "inLanguage": "en",
+        "about": "Best Consulting Companies"
+      }
+    }
+  },
+  "linking_plan": {
+    "internal_links": [
+      {
+        "anchor_text": "SEO keyword research tools",
+        "suggested_target_slug": "seo-keyword-research-tools"
+      }
+    ],
+    "external_references": [
+      {
+        "anchor_text": "State of Remote Work report",
+        "url": "https://buffer.com/state-of-remote-work",
+        "context_hint": "Cite in the section about why productivity tools matter."
+      }
+    ]
+  },
+  "validation": {
+    "header_structure_ok": true,
+    "primary_keyword_in_title": true,
+    "primary_keyword_in_intro": true,
+    "keyword_densities": [],
+    "schema_valid": true,
+    "content_score": 0.8,
+    "notes": []
+  },
+  "error_message": null
+}
+
